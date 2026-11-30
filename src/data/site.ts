@@ -22,7 +22,6 @@ export const site = {
   },
   forms: {
     contact: "https://api.leadconnectorhq.com/widget/form/xmZtDdlOE7JVlEo9HHFC",
-    newsletter: "https://api.leadconnectorhq.com/widget/form/ShGG4vqPjgjU4jA3G0FU",
   },
   external: {
     evd: "https://escuelavaloresdivinos.org",

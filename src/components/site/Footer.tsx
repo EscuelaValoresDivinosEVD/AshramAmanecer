@@ -1,6 +1,5 @@
 import { mostrarTalleres } from "@/data/eventos";
 import { footerColumns, site } from "@/data/site";
-import FormEmbed from "./FormEmbed";
 import TLink from "./TLink";
 
 export default function Footer() {
@@ -42,10 +41,10 @@ export default function Footer() {
             <span className="t-label">Escríbenos</span>
             <strong>Contáctanos</strong>
           </TLink>
-          <div className="tile tile-wide">
-            <span className="t-label">Newsletter · Recibe las próximas actividades</span>
-            <FormEmbed src={site.forms.newsletter} title="Newsletter" height={190} />
-          </div>
+          <TLink href={`mailto:${site.email}`} className="tile tile-wide">
+            <span className="t-label">Escríbenos por correo</span>
+            <strong>{site.email}</strong>
+          </TLink>
         </div>
       </div>
       <p className="ftr-word" aria-hidden>

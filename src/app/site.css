@@ -1456,9 +1456,10 @@ a.card:hover .card-media img {
   grid-column: 1 / -1;
   min-height: 0;
 }
-.tile-wide:hover {
-  background: rgb(var(--crema));
-  color: inherit;
+.tile-wide strong {
+  font-family: var(--reading);
+  font-size: 1.6rem;
+  overflow-wrap: anywhere;
 }
 .tile-accent {
   background: rgb(var(--terracota));

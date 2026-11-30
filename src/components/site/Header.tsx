@@ -112,7 +112,7 @@ export default function Header() {
             <br />
             {site.phone}
           </p>
-          <TLink href="/contactanos/" className="btn btn-accent">
+          <TLink href={`mailto:${site.email}`} className="btn btn-accent">
             Contáctanos
           </TLink>
         </div>

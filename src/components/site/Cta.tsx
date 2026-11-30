@@ -1,3 +1,4 @@
+import { site } from "@/data/site";
 import home from "@/content/inicio.json";
 import Pic from "./Pic";
 import TLink from "./TLink";
@@ -13,7 +14,7 @@ export default function Cta({ image = home.cta.image }: { image?: string }) {
       <div className="cta-inner" data-reveal="stagger">
         <p className="t-label">{label}</p>
         <h2 className="t-display t-xxl">{title}</h2>
-        <TLink href="/contactanos/" className="btn btn-light">
+        <TLink href={`mailto:${site.email}`} className="btn btn-light">
           {button}
         </TLink>
       </div>

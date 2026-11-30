@@ -37,7 +37,7 @@ export default function Footer() {
               <strong>Espacios de Luz</strong>
             </TLink>
           )}
-          <TLink href="/contactanos/" className="tile tile-accent">
+          <TLink href={`mailto:${site.email}`} className="tile tile-accent">
             <span className="t-label">Escríbenos</span>
             <strong>Contáctanos</strong>
           </TLink>

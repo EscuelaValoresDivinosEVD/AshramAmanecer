@@ -175,7 +175,9 @@ function Faq({ b }: { b: Extract<Block, { type: "faq" }> }) {
               <summary>{it.q}</summary>
               <div className="prose">
                 {it.a.map((t, j) => (
-                  <p key={j}>{t}</p>
+                  <p key={j}>
+                    <Rich text={t} />
+                  </p>
                 ))}
               </div>
             </details>
